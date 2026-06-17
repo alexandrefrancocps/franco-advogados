@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proteção Jurídica para Lojas de Veículos | Franco Advogados</title>
+<meta name="description" content="Assessoria jurídica especializada para lojas de veículos. Garantia, vício oculto, Procon e defesa judicial. Franco Advogados, 5 anos no setor automotivo.">
+<style>
+  :root {
+    --azul:    #0D1F3C;
+    --azul2:   #1A3560;
+    --dourado: #C9A84C;
+    --dourado2:#E8C96A;
+    --branco:  #FFFFFF;
+    --cinza1:  #F4F6F9;
+    --cinza2:  #9BAABF;
+    --cinza3:  #3D4F6A;
+    --vermelho:#E24B4A;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background: var(--branco);
+    color: var(--azul);
+    line-height: 1.6;
+  }
+
+  /* ── STICKY CTA BAR ── */
+  .sticky-bar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: var(--azul);
+    border-bottom: 2px solid var(--dourado);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 32px;
+  }
+  .sticky-bar .brand {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: var(--dourado);
+    font-weight: 400;
+  }
+  .sticky-bar .btn-sticky {
+    background: var(--dourado);
+    color: var(--azul);
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 9px 22px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .sticky-bar .btn-sticky:hover { background: var(--dourado2); }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--azul);
+    padding: 120px 24px 72px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    bottom: 0; right: 0;
+    width: 60%; height: 100%;
+    background: linear-gradient(135deg, transparent 40%, #162A50 100%);
+    pointer-events: none;
+  }
+  .hero-eyebrow {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--dourado);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-size: clamp(28px, 5vw, 52px);
+    font-weight: 700;
+    color: var(--branco);
+    line-height: 1.18;
+    max-width: 760px;
+    margin: 0 auto 12px;
+  }
+  .hero h1 em {
+    font-style: normal;
+    color: var(--dourado);
+  }
+  .hero-sub {
+    font-size: clamp(15px, 2vw, 18px);
+    color: var(--cinza2);
+    max-width: 580px;
+    margin: 0 auto 36px;
+    line-height: 1.6;
+  }
+  .hero-divider {
+    width: 60px;
+    height: 2px;
+    background: var(--dourado);
+    margin: 0 auto 36px;
+  }
+  .btn-hero {
+    display: inline-block;
+    background: var(--dourado);
+    color: var(--azul);
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 16px 40px;
+    border-radius: 3px;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+    margin-bottom: 14px;
+    display: inline-block;
+  }
+  .btn-hero:hover { background: var(--dourado2); transform: translateY(-1px); }
+  .hero-note {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 12px;
+    color: var(--cinza3);
+    margin-top: 10px;
+  }
+
+  /* ── TRUST BAR ── */
+  .trust-bar {
+    background: var(--dourado);
+    padding: 14px 24px;
+    text-align: center;
+  }
+  .trust-bar p {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--azul);
+    letter-spacing: 0.5px;
+  }
+
+  /* ── SECTIONS ── */
+  .section { padding: 72px 24px; }
+  .section-inner { max-width: 860px; margin: 0 auto; }
+  .section-alt { background: var(--cinza1); }
+
+  .section-label {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--dourado);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .section-title {
+    font-size: clamp(22px, 3.5vw, 34px);
+    font-weight: 700;
+    color: var(--azul);
+    line-height: 1.2;
+    margin-bottom: 16px;
+  }
+  .section-title em {
+    font-style: normal;
+    color: var(--dourado);
+  }
+  .section-body {
+    font-size: 16px;
+    color: var(--cinza3);
+    line-height: 1.7;
+    max-width: 680px;
+  }
+  .divider-gold {
+    width: 48px;
+    height: 2px;
+    background: var(--dourado);
+    margin: 20px 0;
+  }
+
+  /* ── PROBLEMA ── */
+  .problema-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+  }
+  .problema-card {
+    background: var(--branco);
+    border: 1px solid #DDE3EE;
+    border-top: 3px solid var(--dourado);
+    padding: 28px 24px;
+    border-radius: 4px;
+  }
+  .problema-card .icon {
+    font-size: 28px;
+    margin-bottom: 14px;
+    display: block;
+  }
+  .problema-card h3 {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--azul);
+    margin-bottom: 8px;
+    letter-spacing: 0.3px;
+  }
+  .problema-card p {
+    font-size: 14px;
+    color: var(--cinza3);
+    line-height: 1.6;
+  }
+
+  /* ── SOBRE ── */
+  .sobre-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+    margin-top: 40px;
+  }
+  @media (max-width: 640px) { .sobre-grid { grid-template-columns: 1fr; gap: 32px; } }
+  .sobre-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .stat-box {
+    background: var(--azul);
+    padding: 24px 20px;
+    border-radius: 4px;
+    border-bottom: 2px solid var(--dourado);
+  }
+  .stat-box .num {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--dourado);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .stat-box .lbl {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 11px;
+    color: var(--cinza2);
+    letter-spacing: 0.5px;
+  }
+  .sobre-quote {
+    font-size: 18px;
+    font-style: italic;
+    color: var(--azul2);
+    border-left: 3px solid var(--dourado);
+    padding-left: 20px;
+    line-height: 1.6;
+    margin-top: 24px;
+  }
+
+  /* ── PLANOS ── */
+  .planos-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 24px;
+    margin-top: 40px;
+    align-items: start;
+  }
+  @media (max-width: 680px) { .planos-grid { grid-template-columns: 1fr; } }
+
+  .plano-card {
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .plano-header {
+    padding: 24px 28px 20px;
+  }
+  .plano-body { padding: 24px 28px; }
+  .plano-destaque .plano-header { background: var(--azul); }
+  .plano-destaque .plano-body { background: #0F2444; }
+  .plano-ancor .plano-header { background: var(--cinza1); border: 1px solid #DDE3EE; border-bottom: none; }
+  .plano-ancor .plano-body { background: var(--cinza1); border: 1px solid #DDE3EE; border-top: none; }
+
+  .plano-badge {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .plano-destaque .plano-badge { color: var(--dourado); }
+  .plano-ancor .plano-badge { color: var(--cinza3); }
+
+  .plano-name {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 22px;
+    font-weight: 900;
+    margin-bottom: 4px;
+  }
+  .plano-destaque .plano-name { color: var(--branco); }
+  .plano-ancor .plano-name { color: var(--azul); }
+
+  .plano-desc {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .plano-destaque .plano-desc { color: var(--cinza2); }
+  .plano-ancor .plano-desc { color: var(--cinza3); }
+
+  .plano-lista { list-style: none; padding: 0; }
+  .plano-lista li {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 13.5px;
+    padding: 9px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    line-height: 1.45;
+  }
+  .plano-ancor .plano-lista li { border-bottom-color: #DDE3EE; }
+  .plano-destaque .plano-lista li { color: var(--cinza2); }
+  .plano-ancor .plano-lista li { color: var(--cinza3); }
+  .plano-lista li::before {
+    content: '✔';
+    color: var(--dourado);
+    font-size: 12px;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  .plano-cta {
+    margin-top: 22px;
+    display: block;
+    text-align: center;
+    background: var(--dourado);
+    color: var(--azul);
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 13px 20px;
+    border-radius: 3px;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+  .plano-cta:hover { background: var(--dourado2); }
+  .plano-nota {
+    font-size: 11px;
+    color: var(--cinza2);
+    text-align: center;
+    margin-top: 10px;
+    font-style: italic;
+  }
+
+  /* ── CASOS ── */
+  .casos-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 36px;
+  }
+  .caso-item {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+    align-items: start;
+    padding: 24px;
+    background: var(--branco);
+    border: 1px solid #DDE3EE;
+    border-left: 3px solid var(--dourado);
+    border-radius: 4px;
+  }
+  .caso-num {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--dourado);
+    line-height: 1;
+    min-width: 36px;
+  }
+  .caso-content h3 {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--azul);
+    margin-bottom: 6px;
+    letter-spacing: 0.3px;
+  }
+  .caso-content p {
+    font-size: 14px;
+    color: var(--cinza3);
+    line-height: 1.6;
+  }
+
+  /* ── DOCUMENTOS ── */
+  .docs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px;
+    margin-top: 36px;
+  }
+  .doc-item {
+    background: var(--azul);
+    padding: 18px 20px;
+    border-radius: 4px;
+    border-bottom: 2px solid var(--dourado);
+  }
+  .doc-item .num {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--dourado);
+    margin-bottom: 8px;
+  }
+  .doc-item p {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--branco);
+    line-height: 1.4;
+  }
+
+  /* ── PARCEIROS ── */
+  .parceiros-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 36px;
+  }
+  @media (max-width: 600px) { .parceiros-grid { grid-template-columns: 1fr 1fr; } }
+  .parceiro-card {
+    border: 1px solid #DDE3EE;
+    border-radius: 4px;
+    padding: 24px 16px;
+    text-align: center;
+  }
+  .parceiro-card .star { font-size: 22px; color: var(--dourado); margin-bottom: 10px; }
+  .parceiro-card p {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--azul);
+  }
+
+  /* ── CTA FINAL ── */
+  .cta-final {
+    background: var(--azul);
+    padding: 80px 24px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .cta-final::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #0D1F3C 50%, #162A50 100%);
+  }
+  .cta-final > * { position: relative; }
+  .cta-eyebrow {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--dourado);
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .cta-final h2 {
+    font-size: clamp(24px, 4vw, 40px);
+    font-weight: 700;
+    color: var(--branco);
+    line-height: 1.2;
+    max-width: 600px;
+    margin: 0 auto 14px;
+  }
+  .cta-final h2 em {
+    font-style: normal;
+    color: var(--dourado);
+  }
+  .cta-final p {
+    font-size: 16px;
+    color: var(--cinza2);
+    max-width: 480px;
+    margin: 0 auto 36px;
+  }
+
+  .cta-canais {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: center;
+    margin-bottom: 28px;
+  }
+  .canal-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(201,168,76,0.3);
+    padding: 14px 24px;
+    border-radius: 3px;
+    text-decoration: none;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .canal-btn:hover {
+    border-color: var(--dourado);
+    background: rgba(201,168,76,0.08);
+  }
+  .canal-btn .canal-label {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: var(--dourado);
+    display: block;
+    margin-bottom: 2px;
+  }
+  .canal-btn .canal-val {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--branco);
+  }
+  .btn-cta-principal {
+    display: inline-block;
+    background: var(--dourado);
+    color: var(--azul);
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 18px 48px;
+    border-radius: 3px;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+    margin-bottom: 14px;
+  }
+  .btn-cta-principal:hover { background: var(--dourado2); transform: translateY(-1px); }
+  .cta-aviso {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 11px;
+    color: var(--cinza3);
+    font-style: italic;
+  }
+
+  /* ── DISCLAIMER ── */
+  .disclaimer {
+    background: #F9F9F6;
+    border-top: 1px solid #E0E4ED;
+    padding: 28px 24px;
+    text-align: center;
+  }
+  .disclaimer p {
+    font-family: 'Helvetica Neue', Helvetica, sans-serif;
+    font-size: 11px;
+    color: #999;
+    max-width: 680px;
+    margin: 0 auto;
+    line-height: 1.6;
+  }
+
+  /* ── RESPONSIVO ── */
+  @media (max-width: 500px) {
+    .sticky-bar { padding: 10px 16px; }
+    .sticky-bar .brand { font-size: 10px; letter-spacing: 2px; }
+    .sobre-stats { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- STICKY BAR -->
+<header class="sticky-bar">
+  <span class="brand">FRANCO ADVOGADOS</span>
+  <a href="https://wa.me/19992525354" class="btn-sticky">LIGAR AGORA</a>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="hero-eyebrow">Proteção Jurídica para Lojas de Veículos</p>
+  <h1>Sua loja está preparada<br>para a próxima <em>reclamação</em>?</h1>
+  <div class="hero-divider"></div>
+  <p class="hero-sub">Assessoria preventiva e contenciosa especializada no setor automotivo. Documentação, garantia, Procon e defesa judicial — tudo sob o mesmo contrato.</p>
+  <a href="https://wa.me/19992525354" class="btn-hero">FALAR COM UM ADVOGADO</a>
+  <p class="hero-note">Atendimento em horário comercial · Sem compromisso</p>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <p>5 anos com lojistas de veículos &nbsp;·&nbsp; Escritório especializado em direito do consumidor automotivo &nbsp;·&nbsp; Atendimento personalizado</p>
+</div>
+
+<!-- PROBLEMA -->
+<section class="section">
+  <div class="section-inner">
+    <p class="section-label">O problema</p>
+    <h2 class="section-title">O que tira o sono de quem<br>vende veículos</h2>
+    <div class="divider-gold"></div>
+    <p class="section-body">Reclamações de consumidores, disputas sobre garantia e ações judiciais são parte da rotina do setor automotivo. O que separa os lojistas que resolvem bem daqueles que perdem dinheiro é ter estrutura jurídica antes do problema chegar.</p>
+
+    <div class="problema-grid">
+      <div class="problema-card">
+        <span class="icon">⚠️</span>
+        <h3>GARANTIA CONTESTADA</h3>
+        <p>Clientes exigem troca de itens de desgaste como se fossem defeito de fábrica. Sem documentação, fica difícil negar com segurança.</p>
+      </div>
+      <div class="problema-card">
+        <span class="icon">📋</span>
+        <h3>PROCON E RECLAMAÇÕES</h3>
+        <p>Notificações com prazo curto, sem saber se contesta, negocia ou ignora. Respostas erradas geram multas e autuações.</p>
+      </div>
+      <div class="problema-card">
+        <span class="icon">⚖️</span>
+        <h3>AÇÕES JUDICIAIS</h3>
+        <p>Processos por vício oculto, desfazimento de contrato e indenização que poderiam ter sido evitados com um contrato bem feito.</p>
+      </div>
+      <div class="problema-card">
+        <span class="icon">💬</span>
+        <h3>WHATSAPP COMO PROVA</h3>
+        <p>Uma mensagem mal respondida pelo vendedor pode ser usada contra a loja no processo. Sua equipe sabe o que não dizer?</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section section-alt">
+  <div class="section-inner">
+    <p class="section-label">Quem somos</p>
+    <h2 class="section-title">Dois irmãos. Uma <em>especialidade</em>.</h2>
+    <div class="divider-gold"></div>
+
+    <div class="sobre-grid">
+      <div>
+        <p class="section-body">A Franco Advogados é formada por dois irmãos com atuação exclusiva no setor automotivo há mais de 5 anos. Assessoramos lojas de veículos em todo o ciclo jurídico — da padronização dos documentos de venda à defesa em ações judiciais.</p>
+        <blockquote class="sobre-quote">
+          "Não dizemos o que o empresário quer ouvir. Dizemos o que ele precisa saber — e como se proteger."
+        </blockquote>
+        <p style="font-family:'Helvetica Neue',sans-serif;font-size:13px;color:var(--cinza3);margin-top:12px;">Nosso diferencial é o atendimento personalizado para cada loja, respeitando o modo de operar de cada empresário e oferecendo a visão jurídica sem interferir nas decisões de negócio.</p>
+      </div>
+      <div class="sobre-stats">
+        <div class="stat-box">
+          <div class="num">5+</div>
+          <div class="lbl">anos com lojistas</div>
+        </div>
+        <div class="stat-box">
+          <div class="num">100%</div>
+          <div class="lbl">foco automotivo</div>
+        </div>
+        <div class="stat-box">
+          <div class="num">1:1</div>
+          <div class="lbl">atendimento exclusivo</div>
+        </div>
+        <div class="stat-box">
+          <div class="num">2</div>
+          <div class="lbl">advogados dedicados</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section class="section">
+  <div class="section-inner">
+    <p class="section-label">Nossos planos</p>
+    <h2 class="section-title">Escolha o nível de<br><em>proteção</em> da sua loja</h2>
+    <div class="divider-gold"></div>
+    <p class="section-body">Dois formatos de assessoria, adaptados ao momento e ao tamanho do seu negócio.</p>
+
+    <div class="planos-grid">
+      <!-- PROTEÇÃO -->
+      <div class="plano-card plano-destaque">
+        <div class="plano-header">
+          <p class="plano-badge">★ MAIS ESCOLHIDO</p>
+          <h3 class="plano-name">Plano Proteção</h3>
+          <p class="plano-desc">O ponto de partida para operar com segurança jurídica no dia a dia.</p>
+        </div>
+        <div class="plano-body">
+          <ul class="plano-lista">
+            <li>Revisão e padronização dos documentos de venda</li>
+            <li>Modelos prontos: contrato, termos, checklist e garantia</li>
+            <li>Consulta semanal sobre casos de consumidores</li>
+            <li>Orientação por WhatsApp em horário comercial</li>
+            <li>Defesa judicial inclusa no pacote</li>
+            <li>Resposta a Procon e reclamações administrativas</li>
+          </ul>
+          <a href="https://wa.me/19992525354" class="plano-cta">QUERO ESSE PLANO</a>
+          <p class="plano-nota">Sem compromisso — fale conosco antes de decidir</p>
+        </div>
+      </div>
+
+      <!-- BLINDAGEM -->
+      <div class="plano-card plano-ancor">
+        <div class="plano-header">
+          <p class="plano-badge">◆ PROTEÇÃO MÁXIMA</p>
+          <h3 class="plano-name">Plano Blindagem</h3>
+          <p class="plano-desc">Para lojas que querem estrutura completa, equipe treinada e zero margem para erros.</p>
+        </div>
+        <div class="plano-body">
+          <ul class="plano-lista">
+            <li>Tudo do Plano Proteção</li>
+            <li>Análise prévia de casos sensíveis antes de negar garantia</li>
+            <li>Treinamento da equipe comercial sobre documentos e pós-venda</li>
+            <li>Implantação ou treinamento de equipe de pós-venda</li>
+            <li>Auditoria trimestral dos documentos da loja</li>
+          </ul>
+          <a href="https://wa.me/19992525354" class="plano-cta" style="background:var(--azul);color:var(--branco);">CONHECER O PLANO</a>
+        </div>
+      </div>
+    </div>
+
+    <p style="font-family:'Helvetica Neue',sans-serif;font-size:12px;color:#999;margin-top:24px;font-style:italic;text-align:center;">A advocacia é atividade de meio, não de resultado. A Franco Advogados não garante resultados específicos em demandas judiciais.</p>
+  </div>
+</section>
+
+<!-- CASOS FREQUENTES -->
+<section class="section section-alt">
+  <div class="section-inner">
+    <p class="section-label">Casos que atendemos</p>
+    <h2 class="section-title">Situações reais do<br>dia a dia de <em>lojistas</em></h2>
+    <div class="divider-gold"></div>
+
+    <div class="casos-lista">
+      <div class="caso-item">
+        <div class="caso-num">01</div>
+        <div class="caso-content">
+          <h3>GARANTIA NEGADA — DESGASTE NATURAL</h3>
+          <p>Cliente exige troca de freios, embreagem e correia em veículo com mais de 100 mil km. Com documentação adequada, demonstramos que itens de desgaste natural não estão cobertos pela garantia legal — e a negativa se sustenta com segurança jurídica.</p>
+        </div>
+      </div>
+      <div class="caso-item">
+        <div class="caso-num">02</div>
+        <div class="caso-content">
+          <h3>PROCON — COMPOSIÇÃO AMIGÁVEL ANTES DO PROCESSO</h3>
+          <p>Loja recebe notificação do Procon com prazo curto. Analisamos o caso e identificamos quando há espaço para acordo — o que muitas vezes encerra o conflito sem processo judicial e com custo muito menor para ambos os lados.</p>
+        </div>
+      </div>
+      <div class="caso-item">
+        <div class="caso-num">03</div>
+        <div class="caso-content">
+          <h3>VÍCIO OCULTO — ALEGAÇÃO SEM COMPROVAÇÃO</h3>
+          <p>Cliente alega meses após a compra que o defeito já existia na venda. Questionamos tecnicamente a origem: sem laudo pericial e sem prova do defeito preexistente, a alegação não se sustenta. Caso encerrado sem indenização.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCUMENTOS -->
+<section class="section">
+  <div class="section-inner">
+    <p class="section-label">Documentos essenciais</p>
+    <h2 class="section-title">A sua loja tem os<br><em>documentos certos</em>?</h2>
+    <div class="divider-gold"></div>
+    <p class="section-body">A proteção começa antes de qualquer problema. Esses são os documentos que toda loja de veículos deveria ter — e que fornecemos ou revisamos dentro do contrato de assessoria.</p>
+
+    <div class="docs-grid">
+      <div class="doc-item"><div class="num">01</div><p>Contrato de Compra e Venda</p></div>
+      <div class="doc-item"><div class="num">02</div><p>Termo de Ciência do Estado do Veículo</p></div>
+      <div class="doc-item"><div class="num">03</div><p>Laudo Cautelar</p></div>
+      <div class="doc-item"><div class="num">04</div><p>Termo de Garantia</p></div>
+      <div class="doc-item"><div class="num">05</div><p>Checklist de Entrega</p></div>
+      <div class="doc-item"><div class="num">06</div><p>Comunicação de Venda</p></div>
+      <div class="doc-item"><div class="num">07</div><p>Política de Pós-Venda</p></div>
+      <div class="doc-item"><div class="num">08</div><p>Respostas Instruídas para Reclamações</p></div>
+      <div class="doc-item"><div class="num">09</div><p>Fluxo Interno contra Confissões por WhatsApp</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PARCEIROS -->
+<section class="section section-alt">
+  <div class="section-inner">
+    <p class="section-label">Quem confia</p>
+    <h2 class="section-title">Lojas que já operam<br>com <em>proteção jurídica</em></h2>
+    <div class="divider-gold"></div>
+    <p class="section-body">Parceiros que escolheram estruturar sua proteção jurídica e hoje operam com mais segurança, previsibilidade e tranquilidade.</p>
+
+    <div class="parceiros-grid">
+      <div class="parceiro-card"><div class="star">★</div><p>Renato Motors</p></div>
+      <div class="parceiro-card"><div class="star">★</div><p>LT Veículos</p></div>
+      <div class="parceiro-card"><div class="star">★</div><p>Maranello Veículos</p></div>
+      <div class="parceiro-card"><div class="star">★</div><p>JSA Motors</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <p class="cta-eyebrow">Próximo passo</p>
+  <h2>Pronto para proteger<br>sua <em>loja</em>?</h2>
+  <p>A primeira conversa é sem compromisso. Escolha o canal que preferir.</p>
+
+  <div class="cta-canais">
+    <a href="https://wa.me/19992525354" class="canal-btn">
+      <div>
+        <span class="canal-label">TELEFONE / WHATSAPP</span>
+        <span class="canal-val">(19) 99252-5354</span>
+      </div>
+    </a>
+    <a href="mailto:contato@franco-advogados.com" class="canal-btn">
+      <div>
+        <span class="canal-label">E-MAIL</span>
+        <span class="canal-val">contato@franco-advogados.com</span>
+      </div>
+    </a>
+  </div>
+
+  <a href="https://wa.me/19992525354" class="btn-cta-principal">FALAR COM UM ADVOGADO</a>
+  <p class="cta-aviso">Atendimento em horário comercial · Sem compromisso</p>
+</section>
+
+<!-- DISCLAIMER LEGAL -->
+<div class="disclaimer">
+  <p>Franco Advogados · OAB/SP · A advocacia é atividade de meio, não de resultado. Os serviços prestados envolvem dedicação técnica e representação qualificada, sem garantia de resultado específico em qualquer demanda. As informações desta página têm caráter educativo e não constituem consulta jurídica.</p>
+</div>
+
+</body>
+</html>
